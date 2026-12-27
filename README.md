@@ -1,4 +1,4 @@
-# gren-parse
+# purescript-parse
 
 Basic building blocks for the construction of combinatory parsers
 
@@ -9,7 +9,7 @@ Here is a parser for booleans
 
 
 ```
-import SimpleParser as Parse
+import Aramis.Parse.SimpleParser as Parse
 
 parseBool =
     Parse.oneOf
@@ -31,27 +31,16 @@ Nothing
 
 ## Usage
 
-Use `SimpleParser` to construct parsers that operate directly on `String` input.
-
-Advanced parsers first break down their input into a sequence of tokens.
-This is called tokenization.
-You can use `SimpleParser` for this tokenization step.
-Then use `TokenParser` to further process the tokenized input.
-
-Don't worry about tokenization if you're not sure you need it.
-Being able to omit tokenization is a great advantage in combinatory parsing.
-So start with `SimpleParser` if you are new to parser construction.
-This will get you a long way.
-I have written a complete and correct but somewhat inefficient JSON parser this way.
-Sooner or later you will probably realize by yourself that you have to tokenize for certain parsing challenges.
+Use `SimpleParser` for simple parsers that do not require tokenization.
+Or use `SimpleParser` for tokenization and `TokenParser` for the subsequent parsing.
 
 
 ## Documentation
 
-[packages.gren-lang.org/package/aramiscd/gren-parse](https://packages.gren-lang.org/package/aramiscd/gren-parse)
+(todo)
 
 ---
 
-See [aramiscd/gren-json](https://github.com/aramiscd/gren-json) for a JSON parser based on this.
+See [aramiscd/purescript-json](https://github.com/aramiscd/purescript-json) for a JSON parser based on this.
 
 See [https://vimeo.com/171704565](https://vimeo.com/171704565) for an introduction to combinatory parsing.

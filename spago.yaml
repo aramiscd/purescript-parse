@@ -1,0 +1,16 @@
+package:
+  name: parse
+  dependencies:
+    - arrays
+    - strings
+    - vorspiel
+  test:
+    main: Test.Main
+    dependencies: []
+workspace:
+  packageSet:
+    registry: 88.0.1
+  extraPackages:
+    vorspiel:
+      ref: 1.0.3
+      git: https://gitea.nojs.de/aramis/purescript-vorspiel
